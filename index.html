@@ -1,90 +1,260 @@
 <!doctype html>
 <html lang="he" dir="rtl">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="מדריך להורים ולצוותי חינוך על חרדת פרידה בילדות, דרכי התמודדות ומתי כדאי לפנות לעזרה.">
-<title>חרדת פרידה | מדריך להורים ולצוותי חינוך</title>
+<meta name="description" content="מדריך להורים ולצוותי חינוך על חרדת פרידה בילדות, עם תוכנית פרידה, משפטים לדוגמה ומידע על פנייה לעזרה.">
+<title>חרדת פרידה בילדות | מדריך להורים ולצוותי חינוך</title>
 <style>
-:root{color-scheme:light;--ink:#193c37;--muted:#405c56;--paper:#f7faf6;--line:#ccdcd2;--accent:#20634f;--wash:#e3efe7}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.7 Arial,sans-serif}
-a{color:var(--accent);text-underline-offset:.25em}
-a:focus-visible,summary:focus-visible{outline:3px solid #9b500f;outline-offset:5px}
-.wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
-header{border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;flex-wrap:wrap;padding-block:1rem;font-size:1rem}
-nav ul{display:flex;gap:.4rem 1.3rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
-.hero{background:var(--wash);padding-block:clamp(3rem,8vw,7rem)}
-.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:center}
-h1,h2,h3{line-height:1.15;margin:0 0 .8rem}
-h1{font-size:clamp(3.2rem,9vw,6.6rem);letter-spacing:-.06em}
-h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.035em}
-h3{font-size:1.35rem}
-p{margin:.65rem 0 0}
-.eyebrow{font-weight:bold;margin:0 0 .9rem;color:var(--accent);font-size:1rem}
-.lead{max-width:34rem;font-size:1.3rem}
-.button{display:inline-block;background:var(--accent);color:white;padding:.65rem 1.25rem;border-radius:.55rem;margin-top:1.4rem;text-decoration:none;font-weight:bold}
-.example{margin:0;background:#fff7e5;border-radius:1.3rem;padding:clamp(1.3rem,4vw,2.5rem);border:1px solid #e4d7b7}
-blockquote p{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.5;font-weight:bold;margin:0}
-blockquote footer{margin-top:.9rem;color:var(--muted);font-size:1rem}
-section{padding-block:clamp(2.4rem,6vw,4rem);scroll-margin-top:1rem}
-section+section{border-top:1px solid var(--line)}
-.intro{max-width:47rem}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
-.card{border:1px solid var(--line);border-radius:.85rem;padding:1.3rem;background:white}
-.steps{padding-inline-start:1.5rem;max-width:52rem}
-li+li{margin-block-start:.5rem}
-nav li+li{margin:0}
-.help{background:var(--wash);padding:clamp(1.4rem,4vw,2.5rem);border-radius:1.3rem}
-details{padding:1rem 0;border-bottom:1px solid var(--line)}
-summary{font-weight:bold;cursor:pointer}
-.bottom{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted);font-size:1rem}
-@media(max-width:690px){.hero .wrap,.grid{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{nav,.button{display:none}.hero,section{padding-block:1rem}.grid{display:block}.card,.help,blockquote{break-inside:avoid}}
-body{font-family:Rubik,Arial,sans-serif}
-.hero{background:radial-gradient(ellipse at 5% 95%,#cde2d5,transparent 55%),var(--wash)}
-.example{border-inline-start:5px solid #b7833c;box-shadow:0 12px 30px #254c3610}
-.example footer{font-weight:bold}
-.intro,.help p,details p{max-width:65ch}
-.steps{padding:0;list-style:none}
-.steps li{border-inline-start:3px solid #85ac99;padding:.45rem 1.15rem;margin-block:1rem}
-.steps strong{display:block}
-nav a,summary,.bottom a{display:inline-flex;align-items:center;min-height:44px}
-summary{display:list-item;align-content:center}
-.bottom .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
-.skip{position:absolute;inset-inline-start:1rem;top:-8rem;background:white;padding:.65rem;z-index:2}
-.skip:focus{top:.5rem}
-@media(max-width:690px){nav{display:block}nav ul{gap:0 .95rem}.hero{padding-block:2rem}.grid{gap:.6rem}}
-@media print{.skip,.bottom a{display:none}section{break-inside:auto}details::details-content{display:block;content-visibility:visible}}
+:root {
+  color-scheme: light;
+  --paper: #fbf8f1;
+  --ink: #18392f;
+  --muted: #476156;
+  --green: #1c5745;
+  --deep: #153c32;
+  --mint: #e6eee4;
+  --peach: #fae8d6;
+  --line: #d5ded1;
+  --white: #fffdf8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.08rem/1.7 "Arial", sans-serif; }
+:where(h1, h2, h3, p, ul, ol, blockquote) { margin: 0; }
+h1, h2, h3 { line-height: 1.18; }
+h1 { font-size: clamp(3.35rem, 8.3vw, 7rem); letter-spacing: -.06em; }
+h2 { font-size: clamp(2.05rem, 4vw, 3.2rem); letter-spacing: -.035em; }
+h3 { font-size: 1.35rem; }
+a { color: var(--green); text-underline-offset: .23em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #9f4a22; outline-offset: 4px; }
+.wrap { width: min(72rem, 100% - clamp(2rem, 8vw, 7rem)); margin-inline: auto; }
+.skip { position: fixed; inset-block-start: .5rem; inset-inline-start: 1rem; z-index: 5; padding: .6rem 1rem; background: var(--white); transform: translateY(-150%); }
+.skip:focus { transform: none; }
+.site-header { background: var(--white); border-bottom: 1px solid var(--line); }
+.site-header .wrap, .bottom .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .45rem 1.5rem; }
+.site-header .wrap { min-height: 4.5rem; padding-block: .5rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 800; text-decoration: none; }
+.brand-mark { display: grid; place-items: center; width: 2.1rem; aspect-ratio: 1; border-radius: 50%; background: var(--deep); color: #fbe8cf; }
+nav ul { display: flex; flex-wrap: wrap; gap: 0 clamp(.8rem, 2.7vw, 2rem); list-style: none; padding: 0; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .97rem; font-weight: 700; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.hero { padding-block: clamp(3.25rem, 7.5vw, 7rem); background: radial-gradient(ellipse at 0 100%, #ccdccc, transparent 65%), var(--mint); }
+.hero .wrap { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+.eyebrow { font-size: .98rem; font-weight: 700; color: var(--green); margin-block-end: .85rem; }
+.lead { font-size: clamp(1.19rem, 2vw, 1.44rem); line-height: 1.55; max-width: 29ch; margin-block-start: 1.15rem; }
+.button { display: inline-flex; align-items: center; gap: 1rem; background: var(--green); color: white; border-radius: 100px; padding: .7rem 1.2rem; margin-block-start: 1.65rem; font-weight: 700; text-decoration: none; }
+.button:hover { background: var(--deep); }
+.example { margin: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--deep); color: var(--white); border-radius: 1.6rem; padding: clamp(1.55rem, 4vw, 3rem); box-shadow: 0 18px 36px #163b3222; }
+.example::before, .example::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; border: 1px solid #9dc0ac55; width: 15rem; aspect-ratio: 1; inset-inline-end: -6rem; inset-block-end: -9rem; }
+.example::after { width: 19rem; inset-inline-end: -7rem; inset-block-end: -10rem; }
+.example figcaption { color: #f6d4b4; font-weight: 700; font-size: .94rem; margin-block-end: .9rem; }
+.example blockquote { font-size: clamp(1.35rem, 2.4vw, 1.9rem); font-weight: 700; line-height: 1.5; }
+section { padding-block: clamp(2.75rem, 6vw, 5rem); scroll-margin-top: 1rem; }
+.section-head { max-width: 65ch; margin-block-end: 1.55rem; }
+.section-head p { margin-block-start: .85rem; color: var(--muted); }
+.split { display: grid; grid-template-columns: 1.15fr 1fr; align-items: start; gap: clamp(1.25rem, 5vw, 4.5rem); }
+.split p + p { margin-block-start: .8rem; }
+.age-list { display: grid; gap: .75rem; margin: 0; }
+.age-list div { border-inline-start: 3px solid #8aa998; padding: .15rem .9rem; }
+.age-list dt { font-weight: 800; }
+.age-list dd { margin: 0; color: var(--muted); }
+.band { background: #f1f3e9; border-block: 1px solid var(--line); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.card { background: var(--white); border: 1px solid var(--line); border-radius: 1.15rem; padding: clamp(1.15rem, 2.6vw, 1.75rem); }
+.card p { margin-block-start: .7rem; color: var(--muted); }
+.label { display: inline-block; background: var(--mint); border-radius: 100px; padding: .2rem .75rem; margin-block-end: .8rem; color: var(--green); font-size: .92rem; font-weight: 700; }
+.plan { list-style: none; padding: 0; }
+.plan .card { border-block-start: 4px solid #689882; }
+.plan .card:nth-child(2) { border-block-start-color: #bc7548; }
+.plan .card:nth-child(2) .label { background: var(--peach); color: #763b23; }
+.plan .script { color: var(--ink); font-weight: 700; border-block-start: 1px solid var(--line); padding-block-start: .8rem; }
+.note { background: var(--peach); padding: 1.1rem 1.35rem; border-radius: .9rem; margin-block-start: 1.2rem; }
+.checklist { padding-inline-start: 1.3rem; }
+.checklist li + li { margin-block-start: .5rem; }
+.faq-list { display: grid; gap: .65rem; }
+details { background: var(--white); border: 1px solid var(--line); border-radius: .85rem; }
+summary { display: flex; align-items: center; justify-content: space-between; gap: .85rem; min-height: 52px; padding: .65rem 1rem; font-weight: 700; cursor: pointer; border-radius: inherit; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; flex: none; color: var(--green); font-size: 1.4rem; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { padding: 0 1rem 1rem; color: var(--muted); max-width: 75ch; }
+.help-panel { background: var(--deep); color: var(--white); border-radius: 1.4rem; padding: clamp(1.4rem, 4vw, 3rem); }
+.help-panel h2, .help-panel h3 { margin-block-end: .75rem; }
+.help-panel p { color: #e1ede5; }
+.help-panel .checklist { margin-block-start: .7rem; color: #e1ede5; }
+.help-panel .contact { border-inline-start: 3px solid #e6ac85; padding-inline-start: 1.15rem; }
+.sources { border-block-start: 1px solid var(--line); padding-block: 2.5rem; }
+.sources h2 { font-size: 1.6rem; }
+.sources ul { padding-inline-start: 1.2rem; margin-block-start: .7rem; }
+.sources li + li { margin-block-start: .5rem; }
+.bottom { padding-block: 1rem; background: var(--white); border-block-start: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+.bottom a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+@media (max-width: 760px) {
+  .hero .wrap, .split, .grid { grid-template-columns: 1fr; }
+  .hero .wrap, .split { gap: 1.65rem; }
+  .site-header .wrap { padding-block: .6rem .25rem; }
+  .plan .card p { max-width: 60ch; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  :root { --paper: white; --white: white; }
+  body { font-size: 11pt; color: black; }
+  .site-header, .button, .skip, .bottom a { display: none; }
+  .wrap { width: 100%; }
+  .hero, section { padding-block: .8rem; }
+  .hero .wrap, .split, .grid { display: block; }
+  .example, .help-panel, .band { background: white; color: black; box-shadow: none; border: 1px solid #aaa; }
+  .example figcaption, .help-panel p, .help-panel .checklist { color: black; }
+  .example, .card, .note, details { margin-block: .5rem; break-inside: avoid; }
+  details::details-content { display: block; content-visibility: visible; }
+}
 </style>
+</head>
+<body>
 <a class="skip" href="#content">דילוג לתוכן</a>
-<header><nav class="wrap" aria-label="ניווט בדף"><strong>חרדת פרידה</strong><ul><li><a href="#understand">מה זה?</a></li><li><a href="#signs">סימנים</a></li><li><a href="#tools">מה אפשר לעשות?</a></li><li><a href="#help">מתי לפנות לעזרה?</a></li></ul></nav></header>
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">♥</span> נפרדים בביטחון</a>
+    <nav aria-label="ניווט בדף">
+      <ul>
+        <li><a href="#understand">להבין את הקושי</a></li>
+        <li><a href="#signs">לזהות סימנים</a></li>
+        <li><a href="#tools">תוכנית פרידה</a></li>
+        <li><a href="#help">מתי לפנות לעזרה</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 <main id="content" tabindex="-1">
-<div class="hero"><div class="wrap">
-<div><p class="eyebrow">מדריך להורים ולצוותי חינוך</p><h1>חרדת פרידה</h1><p class="lead">למה קשה להיפרד, איך אפשר להקל על רגע הפרידה, ומתי כדאי להתייעץ עם איש מקצוע.</p><a class="button" href="#tools">לכלים מעשיים לפרידה</a></div>
-<blockquote class="example"><p>״אני רואה שקשה לך להיפרד. עכשיו חיבוק, ואז תיכנסי עם הגננת. אחזור לקחת אותך אחרי ארוחת הצהריים.״</p><footer>דוגמה למשפט שאפשר לומר בכניסה לגן</footer></blockquote>
-</div></div>
-<div class="wrap">
-<section id="understand"><h2>מהי חרדת פרידה?</h2><div class="intro"><p>חרדת פרידה היא פחד או מצוקה בזמן פרידה מאדם קרוב, או כבר כשחושבים על הפרידה. אצל תינוקות ופעוטות זו תגובה שכיחה כחלק מההתפתחות. היא עשויה להתגבר בתקופות של שינוי, למשל בתחילת מסגרת חדשה.</p><p>כדי להבין אם נדרשת עזרה, שימו לב לעוצמת המצוקה, למשך שלה ולהשפעתה על השגרה. כשחרדה חזקה ביחס לגיל ולנסיבות, נמשכת ומקשה על פעילויות יומיומיות, כדאי לפנות להערכה מקצועית.</p></div></section>
-<section id="signs"><h2>איך זה יכול להיראות?</h2><div class="grid">
-<article class="card"><h3>במחשבות</h3><p>דאגה שמשהו יקרה להורה, או שאלות חוזרות על מועד החזרה.</p></article>
-<article class="card"><h3>בגוף</h3><p>כאבי בטן, כאבי ראש או בחילה, לפעמים סמוך לפרידה. אם התלונות חוזרות, כדאי לשוחח גם עם רופא הילדים.</p></article>
-<article class="card"><h3>בהתנהגות</h3><p>בכי והיצמדות בזמן הפרידה, קושי להיכנס לגן או לבית הספר, או קושי להירדם לבד.</p></article>
-</div></section>
-<section id="tools"><h2>מה אפשר לעשות?</h2><ol class="steps">
-<li><strong>לתת שם לרגש.</strong> ״אני רואה שקשה לך כשאני הולכת.״ אמרו זאת בקול רגוע, גם כשהילד עדיין נסער.</li>
-<li><strong>לקבוע טקס פרידה קצר וקבוע.</strong> אמרו שלום במפורש, למשל עם חיבוק ונפנוף. לילדים צעירים, תארו את מועד החזרה לפי אירוע שהם מכירים, כמו ״אחרי ארוחת הצהריים״, ובחרו מועד שתוכלו לעמוד בו.</li>
-<li><strong>לתרגל בהדרגה.</strong> התחילו בפרידה קצרה בסביבה מוכרת עם מבוגר שהילד סומך עליו. האריכו בהדרגה לפי היכולת שלו, וציינו את המאמץ שהשקיע גם אם עדיין היה לו קשה.</li>
-<li><strong>לתאם עם הצוות.</strong> קבעו מי יקבל את הילד ומה יעשה מיד אחרי הפרידה. שאלו את הצוות כמה זמן נמשכת המצוקה ואיך הילד משתלב בהמשך היום.</li>
-</ol><details><summary>מה עושים אם הילד בוכה בזמן הפרידה?</summary><p>אפשר להכיר בקושי, לחזור על משפט הפרידה ולהעביר את הליווי למבוגר המוכר שקבעתם מראש. אם המצוקה נמשכת זמן רב אחרי העזיבה או חוזרת בעוצמה גבוהה, כדאי לבחון יחד עם הצוות אם צריך לשנות את התוכנית.</p></details></section>
-<section id="help"><div class="help"><h2>מתי כדאי לפנות לעזרה?</h2><p>כדאי להתייעץ כשהמצוקה עזה, נמשכת לאורך שבועות, מחמירה, או פוגעת בהגעה למסגרת, בשינה או בחיי המשפחה. אם הפגיעה בשגרה משמעותית, אפשר לפנות כבר עכשיו.</p><p>אפשר להתחיל אצל רופא או רופאת הילדים, או לפנות לאנשי מקצוע בבריאות הנפש של ילדים. צוות המסגרת יכול לסייע בתיאור מה שקורה במהלך היום. טיפול קוגניטיבי־התנהגותי (CBT) הוא אחת האפשרויות שאיש מקצוע עשוי להציע.</p></div></section>
-<section aria-labelledby="sources"><h2 id="sources">מקורות לקריאה נוספת</h2><ul>
-<li><a href="https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/">שירות הבריאות הבריטי (NHS) · חרדת פרידה בגיל הרך</a></li>
-<li><a href="https://aacap.org/AACAP/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/The-Anxious-Child-047.aspx">האקדמיה האמריקאית לפסיכיאטריה של הילד והמתבגר · חרדה בילדות</a></li>
-<li><a href="https://www.jaacap.org/article/S089085672030280X/fulltext">הנחיות קליניות להערכה ולטיפול בחרדה בילדים ובמתבגרים</a></li>
-</ul></section>
-</div></main>
-<footer class="bottom"><div class="wrap">המידע בדף מיועד להדרכה כללית. אבחון וטיפול מותאמים נעשים עם איש מקצוע. <a href="#content">חזרה לראש הדף</a></div></footer>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">מדריך להורים ולצוותי חינוך</p>
+        <h1>חרדת פרידה<br>בילדות</h1>
+        <p class="lead">איך מזהים קושי בפרידה, מה אפשר לעשות בבוקר בגן או בבית הספר, ומתי כדאי לפנות לעזרה.</p>
+        <a class="button" href="#tools">לתוכנית פרידה מעשית <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="example">
+        <figcaption>מה אפשר לומר בכניסה לגן?</figcaption>
+        <blockquote>״אני רואה שקשה לך להיפרד. עכשיו חיבוק, ואז תיכנסי עם הגננת. אחזור אחרי ארוחת הצהריים.״</blockquote>
+      </figure>
+    </div>
+  </div>
+
+  <section id="understand" class="wrap" aria-labelledby="understand-title">
+    <div class="section-head"><h2 id="understand-title">למה לפעמים קשה להיפרד?</h2></div>
+    <div class="split">
+      <div>
+        <p>חרדת פרידה היא פחד או מצוקה כשנפרדים מאדם קרוב, או כשחושבים על פרידה שמתקרבת. היא שכיחה אצל תינוקות ופעוטות כחלק מההתפתחות, ועשויה להתגבר בתקופות של שינוי, כמו כניסה למסגרת חדשה או חזרה אחרי חופשה.</p>
+        <p>כדי להבין מה הילד צריך, כדאי להסתכל גם על מה שקורה אחרי הפרידה. ילד שבוכה בכניסה ומצטרף לפעילות אחרי זמן קצר זקוק לליווי שונה מילד שמתקשה להירגע או להשתתף לאורך היום.</p>
+      </div>
+      <dl class="age-list">
+        <div><dt>בגיל הרך</dt><dd>אפשר לתאר את החזרה לפי אירוע מוכר בגן, כמו ״אחרי ארוחת הצהריים״.</dd></div>
+        <div><dt>בגיל בית הספר</dt><dd>אפשר לשאול מה בדיוק מדאיג, לקבוע יחד מי יקבל את הילד ולתכנן מה יעשה מיד בכניסה לכיתה.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="signs" class="band" aria-labelledby="signs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="signs-title">איך הקושי יכול להיראות?</h2>
+        <p>הסימנים יכולים להופיע בזמן הפרידה, בבוקר שלפניה או כבר בערב הקודם.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><h3>במחשבות ובשאלות</h3><p>״מתי תחזרי?״, ״מה אם יקרה לך משהו?״ או בקשה חוזרת לוודא מי בא לאסוף ומתי.</p></article>
+        <article class="card"><h3>בגוף</h3><p>כאבי בטן, כאבי ראש או בחילה, לפעמים סמוך לפרידה. אם התלונות חוזרות, כדאי להתייעץ גם עם רופא או רופאת הילדים.</p></article>
+        <article class="card"><h3>בהתנהגות</h3><p>בכי או היצמדות, קושי להיכנס לגן או לכיתה, הימנעות מלישון לבד או קושי להישאר עם מבוגר מוכר אחר.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="wrap" aria-labelledby="tools-title">
+    <div class="section-head">
+      <h2 id="tools-title">תוכנית פרידה שאפשר לנסות</h2>
+      <p>בחרו טקס קצר שאפשר לחזור עליו, ותאמו עם הצוות מי יקבל את הילד ומה יקרה מיד אחר כך.</p>
+    </div>
+    <ol class="grid plan">
+      <li class="card">
+        <span class="label">לפני הפרידה</span>
+        <h3>לתאר מה עומד לקרות</h3>
+        <p>בשעה רגועה, ספרו מי יביא, מי יקבל ומתי תחזרו. אפשר לתת לילד לבחור בין שתי אפשרויות פשוטות לפרידה, למשל חיבוק או כיף.</p>
+        <p class="script">״מחר דנה תחכה לך בכניסה. נתחבק ליד הדלת, ואחזור אחרי הארוחה.״</p>
+      </li>
+      <li class="card">
+        <span class="label">ברגע הפרידה</span>
+        <h3>להכיר ברגש ולהיפרד</h3>
+        <p>תנו שם למה שהילד מרגיש, אמרו שלום במפורש והעבירו את הליווי לאיש הצוות שסיכמתם איתו. עדיף לומר משפט קצר שאפשר לחזור עליו ברוגע.</p>
+        <p class="script">״אני רואה שקשה לך. עכשיו כיף אחד, ואז דנה תיכנס איתך. נתראה אחרי הארוחה.״</p>
+      </li>
+      <li class="card">
+        <span class="label">אחרי הפרידה</span>
+        <h3>לבדוק מה עזר ולחזק מאמץ</h3>
+        <p>שאלו את הצוות איך הילד נרגע ובמה הצליח להשתתף. כשנפגשים שוב, ציינו פעולה שהילד הצליח לעשות, גם אם הפרידה עדיין הייתה קשה.</p>
+        <p class="script">״היה לך קשה להיפרד, ובכל זאת נכנסת עם דנה ובחרת משחק.״</p>
+      </li>
+    </ol>
+    <div class="note"><strong>אם רוצים לתרגל בבית</strong><p>התחילו בפרידה קצרה בסביבה מוכרת עם מבוגר שהילד סומך עליו. אמרו מתי תחזרו ועמדו בכך. האריכו את הזמן בהדרגה בהתאם למה שהילד מצליח להתמודד איתו.</p></div>
+  </section>
+
+  <section class="band" aria-labelledby="faq-title">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="faq-title">שאלות מהיומיום</h2>
+        <p>איך מגיבים כשהפרידה מתארכת, ומה כדאי לברר עם הצוות?</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>מה עושים אם הילד בוכה כשאני יוצא?</summary>
+          <p>אמרו שאתם רואים שקשה לו, חזרו פעם אחת על משפט הפרידה והעבירו את הליווי למבוגר המוכר. אם הבכי נמשך זמן רב אחרי שאתם יוצאים, שוחחו עם הצוות על התאמת התוכנית.</p>
+        </details>
+        <details>
+          <summary>מה כדאי לצוות לעשות מיד אחרי הפרידה?</summary>
+          <p>לקבל את הילד בשמו, להציע פעילות פתיחה מוכרת ולהישאר לידו לפי הצורך. בעדכון להורים כדאי לתאר מה עזר ומתי הילד חזר להשתתף.</p>
+        </details>
+        <details>
+          <summary>איך נדע אם יש שיפור?</summary>
+          <p>בדקו לאורך כמה ימים כמה זמן לוקח לילד להירגע, האם הוא מצטרף לפעילות ומה הוא מצליח לעשות עם פחות ליווי. לפעמים השיפור הראשון הוא התאוששות מהירה יותר, גם אם עדיין יש בכי בכניסה.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="help" class="wrap" aria-labelledby="help-title">
+    <div class="help-panel split">
+      <div>
+        <h2 id="help-title">מתי כדאי לפנות לעזרה?</h2>
+        <p>כדאי להתייעץ כשהמצוקה חזקה, נמשכת לאורך שבועות, מחמירה או פוגעת בשגרה. אם הפגיעה בשגרה משמעותית, אפשר לפנות כבר עכשיו.</p>
+        <ul class="checklist">
+          <li>הילד מפסיד ימי לימודים או מתקשה להישאר במסגרת.</li>
+          <li>הקושי משפיע על השינה, על פעילויות או על חיי המשפחה.</li>
+          <li>המצוקה נמשכת זמן רב גם אחרי שהפרידה הסתיימה.</li>
+        </ul>
+      </div>
+      <div class="contact">
+        <h3>למי פונים ומה כדאי לספר?</h3>
+        <p>אפשר להתחיל אצל רופא או רופאת הילדים, או לפנות לאיש מקצוע בבריאות הנפש של ילדים. תארו מתי זה התחיל, מה קורה לפני ואחרי הפרידה ואיך זה משפיע על השגרה. הצוות יכול להשלים את התמונה במה שהוא רואה במסגרת.</p>
+        <p>אחד הטיפולים שאיש מקצוע עשוי להציע הוא טיפול קוגניטיבי־התנהגותי (CBT).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sources" aria-labelledby="sources">
+    <h2 id="sources">מקורות לקריאה נוספת</h2>
+    <ul>
+      <li><a href="https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/">שירות הבריאות הבריטי (NHS) על חרדת פרידה בגיל הרך</a></li>
+      <li><a href="https://aacap.org/AACAP/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/The-Anxious-Child-047.aspx">האקדמיה האמריקאית לפסיכיאטריה של הילד והמתבגר על חרדה בילדות</a></li>
+      <li><a href="https://www.jaacap.org/article/S089085672030280X/fulltext">הנחיות קליניות להערכה ולטיפול בחרדה בילדים ובמתבגרים</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="bottom">
+  <div class="wrap">
+    <p>המידע מיועד להדרכה כללית. אבחון וטיפול מותאמים נעשים עם איש מקצוע.</p>
+    <a href="#top">חזרה לראש הדף ↑</a>
+  </div>
+</footer>
+</body>
 </html>

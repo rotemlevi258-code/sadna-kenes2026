@@ -89,10 +89,32 @@ details p { padding: 0 1rem 1rem; color: var(--muted); max-width: 75ch; }
 .sources h2 { font-size: 1.6rem; }
 .sources ul { padding-inline-start: 1.2rem; margin-block-start: .7rem; }
 .sources li + li { margin-block-start: .5rem; }
+[hidden] { display: none !important; }
+.comments { background: var(--mint); border-block-start: 1px solid var(--line); }
+.comments .split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.comment-form, .comment-list { display: grid; gap: .8rem; }
+.comment-form label { display: grid; gap: .25rem; font-weight: 700; }
+.comment-form :is(input, textarea) {
+  width: 100%;
+  border: 1px solid #82998b;
+  border-radius: .5rem;
+  padding: .65rem .8rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+.comment-form textarea { min-height: 7rem; resize: vertical; }
+.comment-form button { justify-self: start; margin: 0; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.comment-form button:disabled { opacity: .75; cursor: wait; }
+.comment-note, .comment-status { color: var(--muted); }
+.comment-list { list-style: none; padding: 0; }
+.comment-list p { white-space: pre-wrap; }
+.comment-list :is(strong, p) { overflow-wrap: anywhere; }
+.comment-feed h3 { margin-block-end: .75rem; }
 .bottom { padding-block: 1rem; background: var(--white); border-block-start: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
 .bottom a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 @media (max-width: 760px) {
-  .hero .wrap, .split, .grid { grid-template-columns: 1fr; }
+  .hero .wrap, .split, .grid, .comments .split { grid-template-columns: 1fr; }
   .hero .wrap, .split { gap: 1.65rem; }
   .site-header .wrap { padding-block: .6rem .25rem; }
   .plan .card p { max-width: 60ch; }
@@ -249,6 +271,31 @@ details p { padding: 0 1rem 1rem; color: var(--muted); max-width: 75ch; }
       <li><a href="https://www.jaacap.org/article/S089085672030280X/fulltext">הנחיות קליניות להערכה ולטיפול בחרדה בילדים ובמתבגרים</a></li>
     </ul>
   </section>
+  <section class="comments" id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="comments-title">תגובות</h2>
+        <p>אפשר לשתף מה עזר לכם או לשאול שאלה כללית. תגובות יופיעו כאן לאחר בדיקה ואישור.</p>
+      </div>
+      <div class="split">
+        <form class="comment-form card" name="comments" method="post" action="/thanks.html" data-netlify="true" netlify-honeypot="website" aria-describedby="comment-note">
+          <input type="hidden" name="form-name" value="comments">
+          <p hidden><label>השאירו ריק <input name="website" tabindex="-1" autocomplete="off"></label></p>
+          <p class="comment-note" id="comment-note">אנא הימנעו משמות מלאים, מפרטי קשר ומפרטים שיכולים לזהות ילדים.</p>
+          <label>שם תצוגה <input name="display-name" maxlength="60" required></label>
+          <label>תגובה <textarea name="message" maxlength="1500" required></textarea></label>
+          <button class="button" type="submit">שליחת תגובה לאישור</button>
+          <p class="comment-status" id="submission-status" role="status"></p>
+        </form>
+        <div class="comment-feed" aria-labelledby="comment-list-title">
+          <h3 id="comment-list-title">תגובות שפורסמו</h3>
+          <p class="comment-status" id="comment-list-status" role="status"></p>
+          <noscript><p>כדי לצפות בתגובות שפורסמו יש להפעיל JavaScript.</p></noscript>
+          <ul class="comment-list" id="comment-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="bottom">
   <div class="wrap">
@@ -256,5 +303,6 @@ details p { padding: 0 1rem 1rem; color: var(--muted); max-width: 75ch; }
     <a href="#top">חזרה לראש הדף ↑</a>
   </div>
 </footer>
+<script src="/comments.js" defer></script>
 </body>
 </html>
